@@ -1,0 +1,92 @@
+@use '../../styles/global/mixins.scss';
+@use '../../styles/global/colors.scss';
+
+.about-us {
+  .container:not(:last-child) {
+    margin-bottom: 254px;
+  }
+
+  &__title {
+    font-family: 'Zen Antique', sans-serif;
+    margin: 0;
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 130%;
+    letter-spacing: -0.01em;
+    text-align: center;
+    color: colors.$black;
+  }
+
+  &__descr {
+    margin: 0;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 161%;
+    letter-spacing: -0.02em;
+    color: colors.$black;
+    opacity: 0.7;
+
+  }
+
+  &__img {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0 30px;
+    top: -150px;
+    z-index: 50;
+
+  }
+
+  &__bottom-content {
+    background-color: #f7f7f7;
+    position: relative;
+    
+  }
+
+  &__list {
+    @include mixins.list-reset;
+    padding: 240px 0 105px 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 895px;
+    margin: 0 auto;
+    gap: 72px;
+    
+
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    gap: 10px;
+    
+    
+    
+  }
+
+  &__item-number {
+    font-family: 'Zen Antique', sans-serif;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 130%;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    text-align: center;
+    color: #e19d06;
+    
+  }
+
+  &__item-text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 130%;
+    text-align: center;
+    color: #000;
+  }
+
+
+}

@@ -1,0 +1,496 @@
+@media (max-width: 1400px) {
+  .header {
+    &__nav {
+      grid-template-columns: auto 250px auto;
+    }
+
+    &__nav-list {
+      gap: 15px;
+    }
+
+    &__nav-link {
+      font-size: 16px;
+    }
+
+    &__nav-call {
+      gap: 15px;
+    }
+
+    &__tel-link {
+      font-size: 16px;
+    }
+
+    &__call-btn {
+      padding: 10px 14px 15px;
+    }
+  }
+}
+
+@media (max-width: 1240px) {
+  .header {
+    min-height: 600px;
+
+    &__nav {
+      margin-bottom: 100px;
+
+    }
+
+    &__title {
+      font-size: 54px;
+    }
+
+    &__link {
+      padding: 20px 30px;
+      bottom: -30px;
+    }
+  }
+
+}
+
+
+@media (max-width: 1040px) {
+  .header {
+    min-height: 550px;
+
+    &__nav {
+      grid-template-columns: auto 250px 270px;
+      justify-content: space-between;
+      margin-bottom: 80px;
+
+    }
+
+    &__nav-link {
+      font-size: 14px;
+    }
+
+    &__tel-link {
+      font-size: 14px;
+    }
+
+    &__call-btn {
+      padding: 10px 10px;
+      font-size: 12px;
+    }
+
+    &__title {
+      font-size: 42px;
+    }
+
+    &__item-descr {
+      font-size: 18px;
+    }
+
+    &__link {
+      padding: 15px 20px;
+    }
+
+    &__content {
+      &::before {
+        filter: blur(150px);
+
+      }
+
+      &::after {
+        filter: blur(150px);
+
+      }
+    }
+  }
+
+  .offers {
+    &__title {
+      font-size: 42px;
+    }
+  }
+
+  .offer-card {
+    padding: 20px;
+  }
+
+  .about-us {
+    &__title {
+      font-size: 42px;
+    }
+
+    &__descr {
+      font-size: 20px;
+    }
+
+    &__img {
+      width: 800px;
+      top: -115px;
+    }
+
+    &__list {
+      padding: 150px 0 105px 0;
+    }
+  }
+
+  .about-us {
+    &__list {
+      justify-content: center;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    &__item-number {
+      font-size: 42px;
+    }
+
+    &__item-text {
+      font-size: 18px;
+    }
+  }
+}
+
+@media (max-width: 940px) {
+  .header {
+    &__title {
+      font-size: 36px;
+    }
+
+    &__burger-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 20px;
+      width: 100%;
+      height: 100%;
+    }
+
+    &__nav-list {
+      display: none;
+    }
+
+    &__nav {
+      grid-template-columns: auto 250px;
+
+    }
+
+    &__item-descr {
+      font-size: 14px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(3, 150px);
+    }
+
+    &__item {
+      svg {
+        width: 40px;
+      }
+    }
+
+    &__nav-call {
+      display: none;
+    }
+
+  }
+
+  .offers {
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    &__title {
+      font-size: 36px;
+    }
+  }
+
+  .about-us {
+    &__title {
+      font-size: 36px;
+    }
+  }
+
+}
+
+@media (max-width: 790px) {
+  .about-us {
+    &__img {
+      width: 600px;
+      top: -84px;
+    }
+
+    .container:not(:last-child) {
+      margin-bottom: 180px;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    min-height: 430px;
+
+    &__nav {
+      padding: 20px;
+    }
+
+    &__title {
+      font-size: 24px;
+      margin-bottom: 40px;
+    }
+
+    &__burger-btn {
+      width: 40px;
+      margin-right: 0;
+    }
+
+    &__nav-call {
+      display: none;
+    }
+
+    &__nav {
+      grid-template-columns: auto 200px;
+      margin-bottom: 50px;
+    }
+
+    &__nav-logo {
+      padding: 0;
+    }
+
+    &__list {
+      grid-template-columns: repeat(3, 120px);
+      gap: 10px;
+    }
+
+    &__item {
+      svg {
+        width: 30px;
+      }
+    }
+
+    &__item-descr {
+      font-size: 12px;
+    }
+
+    &__link {
+      padding: 10px;
+      font-size: 12px;
+      bottom: -15px;
+    }
+
+    &__content {
+      &::before {
+        filter: blur(100px);
+
+      }
+
+      &::after {
+        filter: blur(100px);
+
+      }
+    }
+  }
+
+  .offers {
+    padding-top: 50px;
+    padding-bottom: 50px;
+
+    &__title {
+      font-size: 24px;
+    }
+
+    &__list {
+      grid-template-columns: auto;
+    }
+  }
+
+  .about-us {
+    &__title {
+      font-size: 24px;
+    }
+
+    &__descr {
+      font-size: 16px;
+    }
+
+    &__img {
+      width: 450px;
+      top: -62px;
+    }
+
+    &__list {
+      padding: 100px 0 50px;
+      grid-template-columns: repeat(3, 100px);
+    }
+
+    .container:not(:last-child) {
+      margin-bottom: 120px;
+    }
+
+    &__item-number {
+      font-size: 24px;
+    }
+
+    &__item-text {
+      font-size: 14px;
+    }
+  }
+
+  .offer-card {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 30px;
+
+    &__subtitle {
+      padding: 0;
+      text-align: start;
+      font-size: 16px;
+    }
+
+    &__descr {
+      text-align: start;
+      font-size: 14px;
+    }
+  }
+  .menu {
+    &__link {
+      font-size: 10px;
+    }
+    &__tel-link {
+      font-size: 10px;
+    }
+    &__btn {
+      font-size: 10px;
+      padding: 10px 5px;
+    }
+  }
+}
+
+@media (max-width: 450px) {
+  .container {
+    padding: 0 10px;
+  }
+
+  .header {
+    min-height: 300px;
+
+    .container {
+      padding: 0;
+    }
+
+    &__nav {
+      padding: 10px;
+      grid-template-columns: auto 150px
+    }
+
+    &__link {
+      padding: 10px;
+      font-size: 8px;
+      bottom: -12px;
+    }
+
+    &__burger-btn {
+      gap: 5px;
+
+      span {
+        width: 30px;
+      }
+    }
+
+    &__title {
+      font-size: 18px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(3, 80px);
+    }
+
+    &__item {
+      svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    &__item-descr {
+      font-size: 8px;
+    }
+
+    &__content {
+      &::before {
+        filter: blur(65px);
+
+      }
+
+      &::after {
+        filter: blur(65px);
+
+      }
+    }
+  }
+
+  .offers {
+    padding-top: 40px;
+    padding-bottom: 40px;
+
+    &__title {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .offer-card {
+    grid-template-columns: auto auto;
+    padding: 15px;
+    gap: 10px;
+
+    &__image {
+      width: 40px;
+    }
+
+    &__subtitle {
+      font-size: 12px;
+    }
+
+    &__descr {
+      font-size: 10px;
+    }
+  }
+
+  .about-us {
+    .container:not(:last-child) {
+      margin-bottom: 80px;
+    }
+
+    &__img {
+      width: 300px;
+      padding: 0;
+      top: -47px;
+    }
+
+    &__title {
+      font-size: 18px;
+    }
+
+    &__descr {
+      font-size: 12px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(3, 80px);
+      gap: 10px;
+      padding: 60px 0 50px 0;
+    }
+
+    &__item {
+      gap: 0;
+    }
+
+    &__item-number {
+      font-size: 20px;
+
+    }
+
+    &__item-text {
+      font-size: 10px;
+    }
+  }
+
+  .menu {
+    &__content {
+      width: 157px;
+    }
+  }
+}

@@ -1,0 +1,112 @@
+@use '../../styles/global/mixins.scss';
+@use '../../styles/global/colors.scss';
+
+.menu {
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba($color: colors.$black, $alpha: 0.5);
+  z-index: 100;
+  animation: fade .5s ease-in-out;
+
+
+
+  @keyframes fade {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+
+  }
+
+  &__content {
+    position: absolute;
+    background-color: colors.$orange;
+    
+    width: 35%;
+    max-width: 300px;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 101;
+    animation: move .5s ease-in-out;
+    transition: all .5s ease-in-out;
+    
+
+    @keyframes move {
+      0% {
+        transform: translateX(-300px);
+      }
+      100% {
+        transform: translateX(0);
+      }
+    }
+    
+
+  }
+
+  &__links-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    
+  }
+
+  &__link {
+    color: colors.$black;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    
+
+    &:hover {
+      color: colors.$white;
+      transition: all .2s ease-in-out;
+    }
+  }
+
+  &__tel-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center
+  }
+
+  &__btn {
+    @include mixins.btn-reset;
+    border-radius: 30px;
+    padding: 12px 10px 15px;
+    background: #fff;
+    color: #161616;
+    font-weight: 600;
+    font-size: 12px;
+    max-width: 200px;
+
+    &:hover {
+      background-color: colors.$black;
+      color: colors.$white;
+      transition: all .2s ease-in-out;
+    }
+  }
+
+  &__tel-link {
+    color: colors.$black;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+
+    &:hover {
+      color: colors.$white;
+      transition: all .2s ease-in-out;
+    }
+  }
+
+
+}

@@ -1,0 +1,66 @@
+@use '../../styles/global/mixins.scss';
+@use '../../styles/global/colors.scss';
+
+.offers {
+  padding-top: 114px;
+  padding-bottom: 105px;
+
+  &__title {
+    margin: 0;
+    margin-bottom: 50px;
+    font-family: 'Zen Antique', sans-serif;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 130%;
+    letter-spacing: -0.01em;
+    text-align: center;
+    color: colors.$black;
+
+  }
+
+  &__list {
+    @include mixins.list-reset;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+.offer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: colors.$grey;
+  padding: 50px 50px 40px 50px;
+  border-radius: 10px;
+  height: 100%;
+  text-align: center;
+  gap: 18px;
+
+ 
+
+  &__subtitle {
+    margin: 0;
+    padding: 0 25px;
+    margin-bottom: 9px;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: colors.$black;
+  }
+
+  &__descr {
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    color: colors.$black;
+    opacity: 0.5;
+  }
+}
+
+.offer-card--ligh-grey {
+  background-color: colors.$light-grey;
+}

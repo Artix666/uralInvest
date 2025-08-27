@@ -1,0 +1,219 @@
+@use '../../styles/global/mixins.scss';
+@use '../../styles/global/colors.scss';
+
+.header {
+  width: 100%;
+  background-image: url(../../img/header/header-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 794px;
+  position: relative;
+  z-index: 10;
+
+  &__burger-btn {
+     display: flex;
+     flex-direction: column;
+     gap: 8px;
+     cursor: pointer;
+     display: none;
+    span {
+      width: 40px;
+      height: 2px;
+      background-color: rgba($color: colors.$white, $alpha: 0.7);
+    }
+    
+  }
+
+
+
+  &__nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 36px 24px 48px;
+    margin-bottom: 154px;
+    border-bottom: 1px solid rgba($color: colors.$white, $alpha: 0.7);
+
+  }
+
+  &__nav-list {
+    @include mixins.list-reset;
+    display: flex;
+    gap: 30px;
+    padding-right: 20px;
+
+  }
+
+  &__nav-link {
+    font-weight: 600;
+    font-size: 18px;
+    color: #fff;
+    display: flex;
+
+    &:hover {
+      color: colors.$light-orange;
+      transition: all .2s ease-in-out;
+    }
+    &:active {
+      color: colors.$white;
+      opacity: 1;
+      transition: all .2s ease-in-out;
+    }
+  }
+
+  &__nav-logo {
+    display: flex;
+    justify-content: center;
+    padding-right: 15px;
+  }
+
+
+  &__nav-call {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: end;
+
+
+  }
+
+  &__tel-link {
+    font-weight: 600;
+    font-size: 18px;
+    color: colors.$white;
+    opacity: 0.6;
+
+    &:hover {
+      color: colors.$light-orange;
+      opacity: 1;
+      transition: all .2s ease-in-out;
+    }
+    &:active {
+      color: colors.$white;
+      opacity: 1;
+      transition: all .2s ease-in-out;
+    }
+  }
+
+  &__call-btn {
+    @include mixins.btn-reset;
+    border-radius: 30px;
+    padding: 12px 18px 15px;
+    background: #fff;
+    color: #161616;
+
+    &:hover {
+      background: colors.$dark-grey;
+      transition: all .2s ease-in-out;
+    }
+    &:active {
+      background: colors.$light-grey;
+      transition: all .2s ease-in-out;
+    }
+
+  }
+
+  &__content {
+    padding: 0 20px;
+    margin: 0 auto;
+
+    &::before {
+      content: '';
+      position: absolute;
+      width: 20%;
+      height: 20%;
+      z-index: -1;
+      top: 40%;
+      left: 50%;
+      background-color: #ee684a;
+      filter: blur(200px);
+
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 20%;
+      height: 20%;
+      z-index: -1;
+      top: 50%;
+      left: 40%;
+      background-color: colors.$light-orange;
+      filter: blur(200px);
+
+    }
+  }
+
+  &__title {
+    margin: 0 auto;
+    color: colors.$white;
+    font-family: 'Zen Antique';
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 110%;
+    letter-spacing: -0.03em;
+    margin-bottom: 56px;
+    max-width: 918px;
+    text-align: center;
+  }
+
+  &__list {
+    @include mixins.list-reset;
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    justify-content: center;
+    gap: 30px;
+
+
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+  }
+
+  &__item-descr {
+    margin: 0;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color: colors.$white;
+  }
+
+  &__link {
+    position: absolute;
+    bottom: -42px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    margin: 0 auto;
+    max-width: 300px;
+    @include mixins.btn-reset;
+    color: colors.$white;
+    border-radius: 10px;
+    padding: 24px 40px 31px;
+    box-shadow: 0 4px 5px -1px rgba(238, 187, 74, 0.25), 0 25px 35px -10px rgba(238, 187, 74, 0.25), inset 0 -2px 5px 0 #af6a16;
+    background: #eebb4a;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: colors.$brown;
+    text-shadow: 0 1px 1px 0 #ffe380;
+
+    &:hover {
+      background-color: colors.$white;
+      color: colors.$black;
+      transition: all .2s ease-in-out;
+      box-shadow: 0 4px 5px -1px rgba(0, 0, 0, 0.25), 0 25px 35px -10px rgba(255, 255, 255, 0.25), inset 0 -2px 5px 0 #ccc9c9;
+    }
+
+  }
+}
